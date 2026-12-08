@@ -62,20 +62,6 @@ We also evaluated frames whose top-ranked attribute falls in the lower-frequency
 
 The DepthTrack ablation isolates the contribution of TAC. Removing it lowers F-score from 69.7 to 66.1 on the full set (**3.6 points**) and from 62.1 to 51.9 on tail frames (**10.2 points**).
 
-<details>
-<summary><strong>Training and inference settings</strong></summary>
-
-| Setting | Value |
-| --- | --- |
-| Visual backbone | Fast-iTPN with 24 Transformer blocks |
-| Input resolution | 128 × 128 template and 256 × 256 search crop |
-| Optimization | AdamW for 20 epochs, batch size 16, initial learning rate 0.0001 |
-| Prototype warm-up | Three epochs, with calibration active from epoch 4 |
-| Training hardware | Two NVIDIA A800 GPUs |
-| Inference speed | Above 25 FPS on one NVIDIA RTX 4090 |
-
-</details>
-
 ## Citation
 
 
