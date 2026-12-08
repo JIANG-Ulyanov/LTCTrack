@@ -78,11 +78,4 @@ The DepthTrack ablation isolates the contribution of TAC. Removing it lowers F-s
 
 ## Citation
 
-```bibtex
-@inproceedings{wang2027ltctrack,
-  title     = {Calibrating Long-Tailed Semantic Evidence in Multimodal Tracking via Attribute Response Equilibrium},
-  author    = {Wang, Jiahao and Jiang, Chenxi and Li, Suran and Wang, Xinyi and Wang, Jingyu},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027}
-}
-```
+
